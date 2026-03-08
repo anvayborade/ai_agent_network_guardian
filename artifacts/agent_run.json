@@ -1,0 +1,722 @@
+{
+  "observation": {
+    "timestamp": "2025-01-02 14:30:00+00:00",
+    "snapshot_index": 231,
+    "num_nodes": 50,
+    "avg_latency": 13.990548869872635,
+    "avg_packet_loss": 0.00014492786007402615,
+    "avg_utilization": 28.192306198140397,
+    "avg_throughput": 977447375.0940933,
+    "avg_route_flaps": 0.08,
+    "max_temperature": 50.049342096422215,
+    "max_cpu": 51.7346553688391,
+    "tcn_alert_ratio": 0.0,
+    "root_nodes": [
+      23,
+      0,
+      11,
+      1,
+      3,
+      2,
+      10,
+      50,
+      34,
+      4
+    ],
+    "root_risk_scores": [
+      0.161865234375,
+      0.14990234375,
+      0.1439208984375,
+      0.128173828125,
+      0.1265869140625,
+      0.1260986328125,
+      0.1171875,
+      0.1143798828125,
+      0.11376953125,
+      0.09893798828125
+    ],
+    "root_avg_latency": 9.10271633319634,
+    "root_avg_packet_loss": 0.00011141620836033579,
+    "root_avg_utilization": 39.73773162661997,
+    "root_avg_route_flaps": 0.0,
+    "root_max_cpu": 51.71869127063768,
+    "root_max_temperature": 50.049342096422215,
+    "num_high_latency_nodes": 0,
+    "num_high_loss_nodes": 0,
+    "num_high_util_nodes": 0,
+    "num_high_flap_nodes": 0,
+    "num_hot_nodes": 0,
+    "blast_radius": 0,
+    "cascade_probability": 0.06494149565696716,
+    "top_future_nodes": [
+      0,
+      3,
+      1,
+      23,
+      2,
+      11,
+      10,
+      12,
+      50,
+      34
+    ],
+    "top_future_scores": [
+      0.16868948936462402,
+      0.1618293970823288,
+      0.15893691778182983,
+      0.15364307165145874,
+      0.1498478651046753,
+      0.14811058342456818,
+      0.13664492964744568,
+      0.11919060349464417,
+      0.1151089072227478,
+      0.11403143405914307
+    ],
+    "node_metrics": {
+      "0": {
+        "latency": 8.127662853724939,
+        "packet_loss": 5.453027625798389e-05,
+        "utilization": 47.86188171200521,
+        "throughput": 4418798828.761083,
+        "route_flaps": 0.0,
+        "cpu": 51.71869127063768,
+        "temperature": 50.049342096422215,
+        "anomaly_label": 0.0
+      },
+      "1": {
+        "latency": 9.425373621651984,
+        "packet_loss": 3.131122217235605e-06,
+        "utilization": 28.43569744023828,
+        "throughput": 1278207100.520401,
+        "route_flaps": 0.0,
+        "cpu": 39.591543840235296,
+        "temperature": 46.50711740519111,
+        "anomaly_label": 0.0
+      },
+      "2": {
+        "latency": 14.014124250926276,
+        "packet_loss": 6.767690971664412e-05,
+        "utilization": 35.34687785153877,
+        "throughput": 900659918.6221135,
+        "route_flaps": 0.0,
+        "cpu": 42.6233787012878,
+        "temperature": 45.71666560381726,
+        "anomaly_label": 0.0
+      },
+      "3": {
+        "latency": 5.255753392018828,
+        "packet_loss": 0.0002918668426189,
+        "utilization": 46.91736518054885,
+        "throughput": 4609957900.724979,
+        "route_flaps": 0.0,
+        "cpu": 51.117739985312845,
+        "temperature": 48.491836715656085,
+        "anomaly_label": 0.0
+      },
+      "4": {
+        "latency": 8.607185992134081,
+        "packet_loss": 0.0002935100460482,
+        "utilization": 27.26038640197761,
+        "throughput": 1410890095.879203,
+        "route_flaps": 0.0,
+        "cpu": 37.42048945529577,
+        "temperature": 45.702157093024034,
+        "anomaly_label": 0.0
+      },
+      "5": {
+        "latency": 10.015348687473688,
+        "packet_loss": 2.005343366030702e-06,
+        "utilization": 33.244872407713906,
+        "throughput": 1137919456.4949117,
+        "route_flaps": 0.0,
+        "cpu": 42.69676084720313,
+        "temperature": 46.56074239457418,
+        "anomaly_label": 0.0
+      },
+      "6": {
+        "latency": 9.710477866035404,
+        "packet_loss": 3.0817268555681084e-05,
+        "utilization": 33.367096940609834,
+        "throughput": 1256190955.5040495,
+        "route_flaps": 0.0,
+        "cpu": 40.467939670809606,
+        "temperature": 46.7211031831337,
+        "anomaly_label": 0.0
+      },
+      "7": {
+        "latency": 9.31762152693213,
+        "packet_loss": 0.0002719417856524,
+        "utilization": 28.51043679283159,
+        "throughput": 790545668.1066123,
+        "route_flaps": 0.0,
+        "cpu": 37.59960088488345,
+        "temperature": 44.66118330468849,
+        "anomaly_label": 0.0
+      },
+      "8": {
+        "latency": 12.390918112681366,
+        "packet_loss": 0.0002247545133396,
+        "utilization": 26.47608954818906,
+        "throughput": 928530591.7849052,
+        "route_flaps": 0.0,
+        "cpu": 37.48936791287316,
+        "temperature": 44.92839996102907,
+        "anomaly_label": 0.0
+      },
+      "9": {
+        "latency": 11.76858499786967,
+        "packet_loss": 0.0003502043275282,
+        "utilization": 24.762017381970992,
+        "throughput": 1113480058.9058852,
+        "route_flaps": 0.0,
+        "cpu": 34.064934577711064,
+        "temperature": 44.184098457506025,
+        "anomaly_label": 0.0
+      },
+      "10": {
+        "latency": 5.796218290540591,
+        "packet_loss": 2.8507942863918983e-05,
+        "utilization": 32.26719504853676,
+        "throughput": 2891805744.522708,
+        "route_flaps": 0.0,
+        "cpu": 40.06831652673846,
+        "temperature": 44.96720871770808,
+        "anomaly_label": 0.0
+      },
+      "11": {
+        "latency": 13.532265072686553,
+        "packet_loss": 0.000181636514454,
+        "utilization": 39.3935293077658,
+        "throughput": 2258138985.3688226,
+        "route_flaps": 0.0,
+        "cpu": 45.49400032047563,
+        "temperature": 48.215796566598506,
+        "anomaly_label": 0.0
+      },
+      "12": {
+        "latency": 7.968633237278322,
+        "packet_loss": 4.130833432040932e-05,
+        "utilization": 32.84728662157002,
+        "throughput": 1262131479.8015802,
+        "route_flaps": 0.0,
+        "cpu": 42.22496397659312,
+        "temperature": 45.49481294874367,
+        "anomaly_label": 0.0
+      },
+      "13": {
+        "latency": 8.845956471224198,
+        "packet_loss": 6.850670110117458e-05,
+        "utilization": 36.00929385180234,
+        "throughput": 1517775758.471816,
+        "route_flaps": 0.0,
+        "cpu": 44.72293638714454,
+        "temperature": 46.37169168635705,
+        "anomaly_label": 0.0
+      },
+      "14": {
+        "latency": 13.645013191921723,
+        "packet_loss": 2.816166084501812e-05,
+        "utilization": 30.726318434920117,
+        "throughput": 700669369.6787746,
+        "route_flaps": 0.0,
+        "cpu": 41.36170716858367,
+        "temperature": 44.45768903995862,
+        "anomaly_label": 0.0
+      },
+      "15": {
+        "latency": 15.133275635844065,
+        "packet_loss": 0.0004067801605223,
+        "utilization": 27.08675281863417,
+        "throughput": 479257444.599503,
+        "route_flaps": 1.0,
+        "cpu": 36.03287060328184,
+        "temperature": 43.56250347653791,
+        "anomaly_label": 0.0
+      },
+      "16": {
+        "latency": 13.920014120248094,
+        "packet_loss": 0.0001836558733795,
+        "utilization": 31.43451491348065,
+        "throughput": 488544047.1848575,
+        "route_flaps": 0.0,
+        "cpu": 40.69053561522225,
+        "temperature": 46.62919518871757,
+        "anomaly_label": 0.0
+      },
+      "17": {
+        "latency": 19.747002220017105,
+        "packet_loss": 1.5262427739894655e-06,
+        "utilization": 30.08657765587451,
+        "throughput": 547658286.3481348,
+        "route_flaps": 0.0,
+        "cpu": 40.097978129699015,
+        "temperature": 44.53316543030963,
+        "anomaly_label": 0.0
+      },
+      "18": {
+        "latency": 22.068566194352663,
+        "packet_loss": 1.1973289020012513e-06,
+        "utilization": 10.354845162031216,
+        "throughput": 176659134.9652656,
+        "route_flaps": 0.0,
+        "cpu": 23.8335378641977,
+        "temperature": 40.96907395082275,
+        "anomaly_label": 0.0
+      },
+      "19": {
+        "latency": 10.951575139422856,
+        "packet_loss": 0.0001300899264675,
+        "utilization": 23.100482919102472,
+        "throughput": 185348871.52441055,
+        "route_flaps": 0.0,
+        "cpu": 35.608737944010265,
+        "temperature": 42.97666889062025,
+        "anomaly_label": 0.0
+      },
+      "20": {
+        "latency": 15.169535592084582,
+        "packet_loss": 0.0008605809832173,
+        "utilization": 27.142360196567783,
+        "throughput": 318768800.74997586,
+        "route_flaps": 0.0,
+        "cpu": 37.95845893960318,
+        "temperature": 44.86508084891711,
+        "anomaly_label": 0.0
+      },
+      "21": {
+        "latency": 14.585397783016983,
+        "packet_loss": 8.867705711979314e-05,
+        "utilization": 27.21876073469373,
+        "throughput": 283025620.2370127,
+        "route_flaps": 1.0,
+        "cpu": 40.45792940228616,
+        "temperature": 45.61960524955944,
+        "anomaly_label": 0.0
+      },
+      "22": {
+        "latency": 19.40943395383878,
+        "packet_loss": 0.0003026160960253,
+        "utilization": 15.73334238853525,
+        "throughput": 125510151.15968367,
+        "route_flaps": 0.0,
+        "cpu": 27.89654347280031,
+        "temperature": 39.90295100119901,
+        "anomaly_label": 0.0
+      },
+      "23": {
+        "latency": 9.172526725899408,
+        "packet_loss": 2.5916286253559356e-05,
+        "utilization": 36.0801844925417,
+        "throughput": 3923485328.363969,
+        "route_flaps": 0.0,
+        "cpu": 46.186178858339545,
+        "temperature": 45.86489672170798,
+        "anomaly_label": 0.0
+      },
+      "24": {
+        "latency": 20.509342956231,
+        "packet_loss": 0.0001962510939604,
+        "utilization": 27.92054588167864,
+        "throughput": 148062541.4459734,
+        "route_flaps": 0.0,
+        "cpu": 38.55733766577055,
+        "temperature": 43.93613657351866,
+        "anomaly_label": 0.0
+      },
+      "25": {
+        "latency": 19.231829174375573,
+        "packet_loss": 1.8579219337941577e-05,
+        "utilization": 13.142193733638212,
+        "throughput": 256479962.31644112,
+        "route_flaps": 0.0,
+        "cpu": 28.800309656655063,
+        "temperature": 41.63506018650171,
+        "anomaly_label": 0.0
+      },
+      "26": {
+        "latency": 12.968830826895829,
+        "packet_loss": 1.871819605202611e-05,
+        "utilization": 30.490814652536844,
+        "throughput": 332915444.9289174,
+        "route_flaps": 0.0,
+        "cpu": 39.68250287981388,
+        "temperature": 44.261636887608,
+        "anomaly_label": 0.0
+      },
+      "27": {
+        "latency": 15.674967373836797,
+        "packet_loss": 1.482919954735292e-05,
+        "utilization": 13.844249795811535,
+        "throughput": 252261117.5987121,
+        "route_flaps": 0.0,
+        "cpu": 26.850397609972973,
+        "temperature": 40.54408201042497,
+        "anomaly_label": 0.0
+      },
+      "28": {
+        "latency": 14.857138346743367,
+        "packet_loss": 2.15233201067368e-05,
+        "utilization": 31.37159750013576,
+        "throughput": 309805116.5739605,
+        "route_flaps": 0.0,
+        "cpu": 41.80674523570677,
+        "temperature": 46.44760163372016,
+        "anomaly_label": 0.0
+      },
+      "29": {
+        "latency": 20.97804205625141,
+        "packet_loss": 8.035637955521999e-06,
+        "utilization": 22.84043819591014,
+        "throughput": 359800402.46312803,
+        "route_flaps": 0.0,
+        "cpu": 35.163156727904095,
+        "temperature": 43.528682835424426,
+        "anomaly_label": 0.0
+      },
+      "30": {
+        "latency": 19.50407840784201,
+        "packet_loss": 1.0763845070979826e-05,
+        "utilization": 32.04992759081037,
+        "throughput": 234506655.42448065,
+        "route_flaps": 0.0,
+        "cpu": 40.81988207244746,
+        "temperature": 45.70171167740483,
+        "anomaly_label": 0.0
+      },
+      "31": {
+        "latency": 19.98744448031413,
+        "packet_loss": 0.000292188164062,
+        "utilization": 21.53595397903377,
+        "throughput": 314351714.1721182,
+        "route_flaps": 1.0,
+        "cpu": 32.08954506462728,
+        "temperature": 41.01086236109083,
+        "anomaly_label": 0.0
+      },
+      "32": {
+        "latency": 15.362512788836938,
+        "packet_loss": 0.0002658961439407,
+        "utilization": 11.595322837276266,
+        "throughput": 161573357.4567792,
+        "route_flaps": 0.0,
+        "cpu": 27.577195283538856,
+        "temperature": 40.41483912593976,
+        "anomaly_label": 0.0
+      },
+      "33": {
+        "latency": 11.88966716810862,
+        "packet_loss": 0.0002429094674678,
+        "utilization": 24.012118690020305,
+        "throughput": 184858443.0534599,
+        "route_flaps": 0.0,
+        "cpu": 34.50055845990174,
+        "temperature": 43.80393293663055,
+        "anomaly_label": 0.0
+      },
+      "34": {
+        "latency": 6.63720689667398,
+        "packet_loss": 8.061527322973802e-07,
+        "utilization": 49.0883066960814,
+        "throughput": 4226707375.6556935,
+        "route_flaps": 0.0,
+        "cpu": 51.7346553688391,
+        "temperature": 49.3887997334647,
+        "anomaly_label": 0.0
+      },
+      "35": {
+        "latency": 15.64062179314588,
+        "packet_loss": 7.381426943479962e-05,
+        "utilization": 31.49984522297327,
+        "throughput": 269742221.9230069,
+        "route_flaps": 0.0,
+        "cpu": 40.98840804839629,
+        "temperature": 45.060763163165255,
+        "anomaly_label": 0.0
+      },
+      "36": {
+        "latency": 13.23294445236109,
+        "packet_loss": 0.0004327590612952,
+        "utilization": 20.10790750775969,
+        "throughput": 202729743.9144252,
+        "route_flaps": 0.0,
+        "cpu": 31.2725874390542,
+        "temperature": 43.09391226577705,
+        "anomaly_label": 0.0
+      },
+      "37": {
+        "latency": 8.633483548560704,
+        "packet_loss": 3.609462347850464e-05,
+        "utilization": 43.60209690702349,
+        "throughput": 2949907923.62732,
+        "route_flaps": 0.0,
+        "cpu": 49.40886243880234,
+        "temperature": 47.73022090911842,
+        "anomaly_label": 0.0
+      },
+      "38": {
+        "latency": 19.27179048597025,
+        "packet_loss": 0.0008429294921461,
+        "utilization": 27.384241624395575,
+        "throughput": 442654558.4099271,
+        "route_flaps": 0.0,
+        "cpu": 38.26595480687711,
+        "temperature": 44.9572749144631,
+        "anomaly_label": 0.0
+      },
+      "39": {
+        "latency": 20.706805450832604,
+        "packet_loss": 0.0001067450626412,
+        "utilization": 27.12445774690925,
+        "throughput": 249715804.173164,
+        "route_flaps": 0.0,
+        "cpu": 38.28087267597699,
+        "temperature": 45.74583246663005,
+        "anomaly_label": 0.0
+      },
+      "40": {
+        "latency": 21.423569347377462,
+        "packet_loss": 0.0001413521786898,
+        "utilization": 18.998929071470304,
+        "throughput": 377644936.92358816,
+        "route_flaps": 0.0,
+        "cpu": 30.42259407693369,
+        "temperature": 40.868444939570864,
+        "anomaly_label": 0.0
+      },
+      "41": {
+        "latency": 15.334543395178356,
+        "packet_loss": 3.1866951463469525e-07,
+        "utilization": 18.31569101354401,
+        "throughput": 122678022.06455605,
+        "route_flaps": 0.0,
+        "cpu": 33.06660678078165,
+        "temperature": 43.1738663055664,
+        "anomaly_label": 0.0
+      },
+      "42": {
+        "latency": 20.884266330176462,
+        "packet_loss": 2.2388028790574945e-05,
+        "utilization": 12.985934816546653,
+        "throughput": 259715823.82037663,
+        "route_flaps": 0.0,
+        "cpu": 26.116213480806767,
+        "temperature": 40.36208559996347,
+        "anomaly_label": 0.0
+      },
+      "43": {
+        "latency": 15.905997659220112,
+        "packet_loss": 6.047172225713487e-05,
+        "utilization": 21.92277840460104,
+        "throughput": 328503216.749729,
+        "route_flaps": 0.0,
+        "cpu": 33.909241379319006,
+        "temperature": 42.949509602397,
+        "anomaly_label": 0.0
+      },
+      "45": {
+        "latency": 15.862966373022385,
+        "packet_loss": 8.023830143668137e-05,
+        "utilization": 32.621173159868775,
+        "throughput": 205928051.0284589,
+        "route_flaps": 1.0,
+        "cpu": 40.95617626766119,
+        "temperature": 46.35055286067048,
+        "anomaly_label": 0.0
+      },
+      "46": {
+        "latency": 15.796211763992794,
+        "packet_loss": 1.5362164646538585e-07,
+        "utilization": 29.652842374396776,
+        "throughput": 348689078.71964806,
+        "route_flaps": 0.0,
+        "cpu": 37.65958990053357,
+        "temperature": 45.194784908056775,
+        "anomaly_label": 0.0
+      },
+      "47": {
+        "latency": 13.594079019782985,
+        "packet_loss": 1.2831375838161575e-05,
+        "utilization": 41.33550200395415,
+        "throughput": 1695228120.3487165,
+        "route_flaps": 0.0,
+        "cpu": 48.51327141260944,
+        "temperature": 48.13596459187052,
+        "anomaly_label": 0.0
+      },
+      "48": {
+        "latency": 16.115091996303665,
+        "packet_loss": 0.0002456014923844,
+        "utilization": 15.789132301914355,
+        "throughput": 148968402.35777107,
+        "route_flaps": 0.0,
+        "cpu": 28.484479222444715,
+        "temperature": 42.14824756898194,
+        "anomaly_label": 0.0
+      },
+      "49": {
+        "latency": 12.633424497778735,
+        "packet_loss": 0.0001539871562393,
+        "utilization": 27.96380629191612,
+        "throughput": 310439836.4768003,
+        "route_flaps": 0.0,
+        "cpu": 38.36349899483707,
+        "temperature": 44.45520853999587,
+        "anomaly_label": 0.0
+      },
+      "50": {
+        "latency": 8.312121973994298,
+        "packet_loss": 6.607964127954174e-06,
+        "utilization": 30.755335703132165,
+        "throughput": 1174541284.7968626,
+        "route_flaps": 0.0,
+        "cpu": 40.21529059589633,
+        "temperature": 45.838620003437946,
+        "anomaly_label": 0.0
+      }
+    }
+  },
+  "hypothesis": {
+    "incident_type": "localized_degradation",
+    "confidence": 0.55,
+    "severity": "low",
+    "suspected_root_nodes": [
+      23,
+      0,
+      11,
+      1,
+      3
+    ],
+    "likely_affected_nodes": [
+      0,
+      3,
+      1,
+      23,
+      2,
+      11,
+      10,
+      12,
+      50,
+      34
+    ],
+    "evidence": [
+      "risk scores elevated on root nodes"
+    ],
+    "blast_radius": 0,
+    "cascade_probability": 0.06494149565696716,
+    "customer_impact": "localized"
+  },
+  "decision": {
+    "selected_action": {
+      "action_type": "reroute_low_priority_traffic",
+      "params": {
+        "target_nodes": [
+          23,
+          0,
+          11
+        ],
+        "traffic_pct": 10
+      },
+      "rationale": "Small reversible reroute around suspicious roots.",
+      "reversibility": "high",
+      "requires_human_approval": false,
+      "estimated_blast_radius": 0,
+      "operational_risk": "low",
+      "memory_penalty": 0.0,
+      "expected_benefit": 0.7
+    },
+    "considered_actions": [
+      {
+        "action_type": "reroute_low_priority_traffic",
+        "params": {
+          "target_nodes": [
+            23,
+            0,
+            11
+          ],
+          "traffic_pct": 10
+        },
+        "rationale": "Small reversible reroute around suspicious roots.",
+        "reversibility": "high",
+        "requires_human_approval": false,
+        "estimated_blast_radius": 0,
+        "operational_risk": "low",
+        "memory_penalty": 0.0,
+        "expected_benefit": 0.7
+      },
+      {
+        "action_type": "collect_diagnostics",
+        "params": {},
+        "rationale": "Gather more evidence on affected roots.",
+        "reversibility": "high",
+        "requires_human_approval": false,
+        "estimated_blast_radius": 0,
+        "operational_risk": "low",
+        "memory_penalty": 0.0,
+        "expected_benefit": 0.62
+      },
+      {
+        "action_type": "create_incident_ticket",
+        "params": {},
+        "rationale": "Escalate if repeated or not improved.",
+        "reversibility": "high",
+        "requires_human_approval": false,
+        "estimated_blast_radius": 0,
+        "operational_risk": "low",
+        "memory_penalty": 0.0,
+        "expected_benefit": 0.52
+      },
+      {
+        "action_type": "increase_monitoring",
+        "params": {},
+        "rationale": "Watch whether degradation spreads.",
+        "reversibility": "high",
+        "requires_human_approval": false,
+        "estimated_blast_radius": 0,
+        "operational_risk": "low",
+        "memory_penalty": 0.0,
+        "expected_benefit": 0.48
+      }
+    ],
+    "planner_source": "heuristic",
+    "explanation": "Selected the highest expected-benefit action after applying safety guardrails and memory penalties.",
+    "guardrail_status": "auto_allowed"
+  },
+  "outcome": {
+    "executed": true,
+    "improved": true,
+    "rollback_triggered": false,
+    "requires_escalation": false,
+    "before_score": 0.15085259151108737,
+    "after_score": 0.05085259151108737,
+    "sla_delta": 0.1,
+    "note": "Small reroute partially reduced localized symptoms.",
+    "action_type": "reroute_low_priority_traffic"
+  },
+  "financial_impact": {
+    "currency": "INR",
+    "incident_type": "localized_degradation",
+    "severity": "low",
+    "severity_band": "Localized / Limited revenue risk",
+    "assumptions_used": {
+      "total_customers": 1000000.0,
+      "baseline_network_capacity_gbps": 800.0,
+      "baseline_hourly_revenue_inr": 600000.0,
+      "enterprise_revenue_share": 0.55,
+      "sla_penalty_rate": 0.01,
+      "expected_repair_hours": 1.5
+    },
+    "estimated_impacted_node_share": 0.1,
+    "estimated_impacted_customers": 100000,
+    "estimated_traffic_loss_pct": 0.115,
+    "estimated_lost_traffic_gbps": 5.061,
+    "estimated_revenue_at_risk_per_hour": 3795.82,
+    "estimated_sla_penalty_per_hour": 181.5,
+    "estimated_total_financial_risk_per_hour": 3977.32,
+    "estimated_total_risk_for_incident": 5965.98,
+    "notes": [
+      "These are estimated business-impact values based on configurable assumptions.",
+      "Traffic loss and revenue risk are derived from model outputs, hotspot spread, and incident severity.",
+      "Use real ISP billing / SLA values later for production-grade estimates."
+    ]
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "total_episodes": 9,
+  "repeated_incident_types": {
+    "congestion": 2,
+    "localized_degradation": 5,
+    "packet_loss": 2
+  },
+  "incident_summaries": {
+    "congestion": {
+      "occurrences": 2,
+      "repeat_detected": true,
+      "avg_before_score": 0.49018711853963043,
+      "avg_after_score": 0.36518711853963043,
+      "avg_sla_delta": 0.125,
+      "improvement_rate": 0.5,
+      "unique_actions_tried": [
+        "collect_diagnostics",
+        "reroute_low_priority_traffic"
+      ],
+      "trend": "improving",
+      "adaptation_detected": true
+    },
+    "localized_degradation": {
+      "occurrences": 5,
+      "repeat_detected": true,
+      "avg_before_score": 0.158920274236058,
+      "avg_after_score": 0.058920274236058,
+      "avg_sla_delta": 0.1,
+      "improvement_rate": 1.0,
+      "unique_actions_tried": [
+        "reroute_low_priority_traffic"
+      ],
+      "trend": "stable",
+      "adaptation_detected": false
+    },
+    "packet_loss": {
+      "occurrences": 2,
+      "repeat_detected": true,
+      "avg_before_score": 0.34613184936123886,
+      "avg_after_score": 0.23613184936123885,
+      "avg_sla_delta": 0.11000000000000001,
+      "improvement_rate": 0.5,
+      "unique_actions_tried": [
+        "collect_diagnostics",
+        "rollback_config"
+      ],
+      "trend": "declining",
+      "adaptation_detected": false
+    }
+  },
+  "top_failed_actions": [
+    {
+      "incident_type": "congestion",
+      "action_type": "collect_diagnostics",
+      "attempts": 1,
+      "failures": 1,
+      "successes": 0,
+      "success_rate": 0.0
+    },
+    {
+      "incident_type": "packet_loss",
+      "action_type": "collect_diagnostics",
+      "attempts": 1,
+      "failures": 1,
+      "successes": 0,
+      "success_rate": 0.0
+    },
+    {
+      "incident_type": "congestion",
+      "action_type": "reroute_low_priority_traffic",
+      "attempts": 1,
+      "failures": 0,
+      "successes": 1,
+      "success_rate": 1.0
+    },
+    {
+      "incident_type": "packet_loss",
+      "action_type": "rollback_config",
+      "attempts": 1,
+      "failures": 0,
+      "successes": 1,
+      "success_rate": 1.0
+    },
+    {
+      "incident_type": "localized_degradation",
+      "action_type": "reroute_low_priority_traffic",
+      "attempts": 5,
+      "failures": 0,
+      "successes": 5,
+      "success_rate": 1.0
+    }
+  ],
+  "adaptation_examples": [
+    {
+      "incident_type": "congestion",
+      "failed_action": "collect_diagnostics",
+      "next_action": "reroute_low_priority_traffic",
+      "next_improved": true
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "currency": "INR",
+  "total_customers": 1000000,
+  "baseline_network_capacity_gbps": 800.0,
+  "baseline_hourly_revenue_inr": 600000.0,
+  "enterprise_revenue_share": 0.55,
+  "avg_customers_per_node": 15000,
+  "sla_penalty_rate_by_severity": {
+    "low": 0.01,
+    "medium": 0.03,
+    "high": 0.07,
+    "critical": 0.15
+  },
+  "expected_repair_hours_by_severity": {
+    "low": 1.5,
+    "medium": 4.0,
+    "high": 8.0,
+    "critical": 16.0
+  }
+}

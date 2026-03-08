@@ -1,0 +1,8 @@
+{
+  "num_nodes": 50,
+  "num_steps": 2016,
+  "num_incidents": 18,
+  "anomaly_rate": 0.01586309523809524,
+  "root_rate": 0.008998015873015873,
+  "future_affected_rate": 0.01586309523809524
+}

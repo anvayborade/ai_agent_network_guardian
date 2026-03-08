@@ -1,0 +1,10 @@
+{
+  "alpha": 0.2,
+  "beta": 0.9,
+  "steps": 2,
+  "blast_threshold": 0.3,
+  "self_loop_weight": 0.1,
+  "f1": 0.6127946127946128,
+  "precision": 0.674074074074074,
+  "recall": 0.5617283950617284
+}

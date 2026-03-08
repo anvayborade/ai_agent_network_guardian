@@ -1,0 +1,27 @@
+{
+  "currency": "INR",
+  "incident_type": "localized_degradation",
+  "severity": "low",
+  "severity_band": "Localized / Limited revenue risk",
+  "assumptions_used": {
+    "total_customers": 1000000.0,
+    "baseline_network_capacity_gbps": 800.0,
+    "baseline_hourly_revenue_inr": 600000.0,
+    "enterprise_revenue_share": 0.55,
+    "sla_penalty_rate": 0.01,
+    "expected_repair_hours": 1.5
+  },
+  "estimated_impacted_node_share": 0.1,
+  "estimated_impacted_customers": 100000,
+  "estimated_traffic_loss_pct": 0.115,
+  "estimated_lost_traffic_gbps": 5.061,
+  "estimated_revenue_at_risk_per_hour": 3795.82,
+  "estimated_sla_penalty_per_hour": 181.5,
+  "estimated_total_financial_risk_per_hour": 3977.32,
+  "estimated_total_risk_for_incident": 5965.98,
+  "notes": [
+    "These are estimated business-impact values based on configurable assumptions.",
+    "Traffic loss and revenue risk are derived from model outputs, hotspot spread, and incident severity.",
+    "Use real ISP billing / SLA values later for production-grade estimates."
+  ]
+}
